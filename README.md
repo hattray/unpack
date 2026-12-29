@@ -18,3 +18,7 @@ The first command builds and installs the app; the second makes it the default f
 ## Test
 
     ./test.sh /path/to/new-folder [real.rar]
+
+## License
+
+[MIT](LICENSE)
